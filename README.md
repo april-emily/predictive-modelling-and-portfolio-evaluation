@@ -7,11 +7,11 @@ A quantitative analysis of foundational vs transformative healthcare stocks — 
 ### What this project does
 Johnson & Johnson (a century-old defensive giant) and CRISPR Therapeutics (a gene-editing pure-play) sit at opposite poles of healthcare investing. This project takes ~8 years of monthly market data (Jan 2019 – Nov 2026) for both stocks, the Nasdaq Composite, and the 10-Year Treasury yield, and asks the questions a portfolio analyst would actually ask:
 
-### How much of each stock's risk is market risk? (CAPM regression)
-### Would a protective put make sense as insurance for the defensive holding? (option payoff construction from live quotes)
-### Can JNJ's price level be forecast six months ahead? (ETS with holdout validation)
-### Is the associated investment project worth funding? (NPV, IRR, and a 1,000-path Monte Carlo)
-### The full pipeline runs under the OSEMN framework (Obtain → Scrub → Explore → Model → iNterpret), on a cache-first data design: local CSV snapshots make the analysis deterministic and offline-safe, with a single flag (refresh_data <- TRUE) re-pulling live data from Yahoo Finance.
+#### How much of each stock's risk is market risk? (CAPM regression)
+#### Would a protective put make sense as insurance for the defensive holding? (option payoff construction from live quotes)
+#### Can JNJ's price level be forecast six months ahead? (ETS with holdout validation)
+#### Is the associated investment project worth funding? (NPV, IRR, and a 1,000-path Monte Carlo)
+#### The full pipeline runs under the OSEMN framework (Obtain → Scrub → Explore → Model → iNterpret), on a cache-first data design: local CSV snapshots make the analysis deterministic and offline-safe, with a single flag (refresh_data <- TRUE) re-pulling live data from Yahoo Finance.
 
 ## Key results
 #### 1 
